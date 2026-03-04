@@ -1,0 +1,19 @@
+public class App {
+   //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+void main() {
+// Array av basklasstypen Fiende
+    Fiender[] monster = new Fiender[2];
+
+    monster[0] = new Troll("Grovfot", 80,100);
+    monster[1] = new Magiker("Zargon", 50, 25);
+
+    System.out.println("--- Börjar striden! ---");
+
+    // Polymorfism: Båda anropar utförAttack(), men med unika effekter
+    for (Fiender f : monster) {
+        f.förflyttning();
+        f.attack();
+    }
+}
+}
